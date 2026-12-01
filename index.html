@@ -359,7 +359,7 @@ section[id],footer[id]{scroll-margin-top:84px}
           <span class="t-main"><span class="t-title">《少年》 · 第七季主题曲</span><br/><span class="t-meta">雨哥到处跑 · 六人演唱 / 作词 · 03:34</span></span>
           <span class="t-play">播放</span>
         </button>
-        <button type="button" class="track" data-bvid="BV1rV4y1G7Bw" data-page="2" data-cid="873736654">
+        <button type="button" class="track" data-bvid="BV1rV4y1G7Bw" data-page="2" data-cid="873736654" data-aid="859451855">
           <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13 -8l-13 -8"/></svg></span><span class="t-no">3</span>
           <span class="t-main"><span class="t-title">《下一个是谁！第四季主题曲！！！》 · 粉丝应援曲</span><br/><span class="t-meta">Vicky宣宣 原创 · 纯享版</span></span>
           <span class="t-play">播放</span>
@@ -672,9 +672,11 @@ btn.classList.add('active');
 var p=btn.querySelector('.t-play'); if(p)p.textContent='播放中';
 var cid=btn.getAttribute('data-cid');
 var bvid=btn.getAttribute('data-bvid');
-/* 带 cid 的曲目（宣宣《第四季主题曲》纯享版 P2，cid=873736654）必须 bvid、cid、page 三参数齐备、cid 在 page 之前，
-   否则播放器会回落到 P1（cid=873717759，有废话版）。生成 src 例：player.html?bvid=BV1rV4y1G7Bw&cid=873736654&page=2 */
-frame.src=cid? 'https://player.bilibili.com/player.html?bvid='+bvid+'&cid='+cid+'&page='+(btn.getAttribute('data-page')||'1')
+var aid=btn.getAttribute('data-aid');
+/* 带 cid 的曲目（宣宣《第四季主题曲》纯享版 P2，cid=873736654）须用 B 站官方分享嵌入的全套参数：
+   aid、bvid、cid、page 四者齐备且顺序如此，缺 aid 时播放器仍会回落到 P1（cid=873717759，有废话版）。
+   生成 src 例：player.html?aid=859451855&bvid=BV1rV4y1G7Bw&cid=873736654&page=2 */
+frame.src=cid? 'https://player.bilibili.com/player.html?aid='+aid+'&bvid='+bvid+'&cid='+cid+'&page='+(btn.getAttribute('data-page')||'1')
              : 'https://player.bilibili.com/player.html?bvid='+bvid+'&page='+(btn.getAttribute('data-page')||'1');
 var tt=btn.querySelector('.t-title'); if(nowPlaying&&tt) nowPlaying.textContent=tt.textContent;
 });

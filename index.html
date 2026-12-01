@@ -145,16 +145,18 @@ td{padding:16px 12px;border-top:none;vertical-align:top;line-height:1.65}
 .extra .m{font-size:12.5px;color:var(--muted);font-family:var(--font-sans);font-variant-numeric:tabular-nums}
 .extra .d{font-size:13.5px;color:var(--muted);line-height:1.7}
 .extra a{font-size:12.5px;word-break:break-all}
-.members{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 28px}
-.member{background:transparent;border-top:2px solid var(--ink-strong);padding:16px 0 4px;position:relative}
+.members{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 28px}
+.member{background:transparent;border-top:2px solid var(--ink-strong);padding:18px 2px 6px;position:relative;display:flex;flex-direction:column}
 .member h3{font-family:var(--font-kai);font-weight:400;margin:2px 0 2px;font-size:21px;letter-spacing:.04em;color:var(--ink-strong)}
-.member .fans{font-weight:400;font-family:var(--font-kai);font-size:25px;color:var(--accent,var(--accent))} .member .fans span{font-size:13px;color:var(--muted);font-weight:500;font-family:var(--font-sans)}
+.member .fans{font-weight:400;font-family:var(--font-kai);font-size:25px;color:var(--accent,var(--accent));margin-top:12px;line-height:1.25} .member .fans span{font-size:13px;color:var(--muted);font-weight:500;font-family:var(--font-sans)}
 .member .uid{font-size:12px;color:var(--muted);font-family:var(--font-sans);font-variant-numeric:tabular-nums}
 .member p{font-size:13.5px;color:var(--muted);margin:8px 0 0;line-height:1.75;text-align:justify}
-.member .slogan{font-family:"Ma Shan Zheng","LXGW WenKai","Kaiti SC","KaiTi",serif;font-size:28px;line-height:1.3;letter-spacing:.04em;color:var(--accent);margin:14px 0 0}
-.badge{font-size:11px;font-family:var(--font-sans);border:1px solid var(--line-strong);color:var(--ink);padding:2px 7px;display:inline-block;margin:2px 2px 0 0}
-.member .keywords{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
-.member .kw{font-size:12.5px;font-weight:700;font-family:var(--font-sans);letter-spacing:.05em;border:1px solid var(--accent);color:var(--ink-strong);padding:3px 10px}
+.member .m-link{margin-top:auto;padding-top:18px}
+.member .badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;min-height:50px;align-content:flex-start}
+.member .slogan{font-family:"Ma Shan Zheng","LXGW WenKai","Kaiti SC","KaiTi",serif;font-size:clamp(25px,2.4vw,28px);line-height:1.35;letter-spacing:.04em;color:var(--accent);margin:16px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.badge{font-size:11px;font-family:var(--font-sans);border:1px solid var(--line-strong);color:var(--ink);padding:2px 7px;display:inline-block;margin:0;line-height:1.5}
+.member .keywords{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+.member .kw{font-size:12.5px;font-weight:700;font-family:var(--font-sans);letter-spacing:.05em;border:1px solid var(--accent);color:var(--ink-strong);padding:4px 11px;line-height:1.5}
 .songs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 28px}
 .song{border-top:2px solid var(--ink-strong);padding:14px 0 4px;color:var(--ink);position:relative;display:flex;flex-direction:column}
 .song .slabel{font-family:var(--font-sans);font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700}
@@ -556,18 +558,18 @@ el.appendChild(d);
 
 var members=[
 {name:"徐大虾咯",uid:"13354765",fans:"851.9万",exact:"精确 8,519,807 · 全员最高",color:"#FB7299",badges:["2022 百大","2019 年度原创栏目奖"],slogan:"你的虾王，无限猖狂",tags:["虾王","机械狗","电竞后羿"],url:"https://space.bilibili.com/13354765"},
-{name:"啊吗粽",uid:"7552204",fans:"约 490 万",exact:"",color:"#FF8A3D",badges:["2021 百大","2019 年度原创栏目奖","2023 年度社会贡献"],slogan:"你的瑞帝，开天辟地",tags:["瑞帝","神子"],url:"https://space.bilibili.com/7552204"},
-{name:"力元君",uid:"19642758",fans:"约 430 万",exact:"",color:"#00A1D6",badges:["2020 百大","2019 年度原创栏目奖"],slogan:"暗影猎手，准备就绪",tags:["暗影猎手","黄力元投球"],url:"https://space.bilibili.com/19642758"},
+{name:"啊吗粽",uid:"7552204",fans:"约 490 万",exact:"",color:"#FF8A3D",badges:["2021 百大","2019 年度原创栏目奖","2023 年度社会贡献"],slogan:"你的瑞帝，开天辟地",tags:["瑞帝","神子","一生之敌"],url:"https://space.bilibili.com/7552204"},
+{name:"力元君",uid:"19642758",fans:"约 430 万",exact:"",color:"#00A1D6",badges:["2020 百大","2019 年度原创栏目奖"],slogan:"暗影猎手，准备就绪",tags:["暗影猎手","黄力元投球","AA兄弟","一生之敌"],url:"https://space.bilibili.com/19642758"},
 {name:"雨哥到处跑",uid:"147166910",fans:"398.7万",exact:"精确 3,987,362",color:"#00B894",badges:["2025 百大","2020 百大"],slogan:"你的郭雨，实力允许",tags:["手术刀之手","锦鲤运"],url:"https://space.bilibili.com/147166910"},
 {name:"自来卷三木",uid:"474702359",fans:"约 310 万",exact:"",color:"#FFC53D",badges:["2021 百大","搞笑视频 UP 主"],slogan:"钢丝球球，世界一流",tags:["神父","恩师三木","成神之路"],url:"https://space.bilibili.com/474702359"},
-{name:"在下哲别",uid:"416128940",fans:"约 300 万",exact:"",color:"#8E6BC8",badges:["2020 百大","2019 年度原创栏目奖"],slogan:"人才猖狂，拥哲为王",tags:[],url:"https://space.bilibili.com/416128940"}
+{name:"在下哲别",uid:"416128940",fans:"约 300 万",exact:"",color:"#8E6BC8",badges:["2020 百大","2019 年度原创栏目奖"],slogan:"人才猖狂，拥哲为王",tags:["AA兄弟"],url:"https://space.bilibili.com/416128940"}
 ];
 var grid=document.getElementById('membersGrid');
 members.forEach(function(m){
 var d=document.createElement('article'); d.className='member'; d.style.setProperty('--accent',m.color);
 var badges=m.badges.map(function(x){return '<span class="badge">'+x+'</span>';}).join('');
 var keywords=m.tags.length?'<div class="keywords">'+m.tags.map(function(x){return '<span class="kw">'+x+'</span>';}).join('')+'</div>':'';
-d.innerHTML='<div class="m-head"><img class="m-face" src="'+(AVA[m.uid]||('assets/avatars/'+m.uid+'.jpg'))+'" alt="'+m.name+' 的 B 站头像"/><div><h3>'+m.name+'</h3><div class="uid">UID '+m.uid+(m.exact?' · '+m.exact:'')+'</div></div></div><div class="fans" style="margin-top:10px">'+m.fans+' <span>粉丝</span></div><div>'+badges+'</div><div class="slogan">'+m.slogan+'</div>'+keywords+'<p><a href="'+m.url+'">→ B 站主页</a></p>';
+d.innerHTML='<div class="m-head"><img class="m-face" src="'+(AVA[m.uid]||('assets/avatars/'+m.uid+'.jpg'))+'" alt="'+m.name+' 的 B 站头像"/><div><h3>'+m.name+'</h3><div class="uid">UID '+m.uid+(m.exact?' · '+m.exact:'')+'</div></div></div><div class="fans">'+m.fans+' <span>粉丝</span></div><div class="badges">'+badges+'</div><div class="slogan">'+m.slogan+'</div>'+keywords+'<p class="m-link"><a href="'+m.url+'">→ B 站主页</a></p>';
 grid.appendChild(d);
 });
 </script>

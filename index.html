@@ -75,8 +75,13 @@ a{color:var(--accent);text-decoration:none} a:hover{color:var(--accent-deep);tex
 .hero{padding:34px 0 4px;position:relative}
 .kicker{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font-family:var(--font-sans);font-size:12.5px;letter-spacing:.22em;font-weight:700}
 .kicker i{width:26px;height:1px;background:var(--accent);display:block}
-h1{font-family:var(--font-kai);font-weight:400;font-size:clamp(46px,8vw,86px);line-height:1.12;margin:20px 0 14px;letter-spacing:.04em;color:var(--ink-strong)}
-h1 em{font-style:normal;color:var(--accent)}
+/* 页头大标题：还原节目海报标题字神韵——马善政体（免费开源）＋海报后期
+   参数：rotate(-2deg) 向右上微倾 / letter-spacing -.02em 收紧贴合 /
+   165deg 橙→红→深红火焰渐变（background-clip:text，深色端 #8F1406 保宣纸底对比度）/
+   filter drop-shadow 双层暖白发光（紧晕 10px + 扩散晕 26px，克制不糊字） */
+h1{display:inline-block;font-family:"Ma Shan Zheng","LXGW WenKai","Kaiti SC","KaiTi","STKaiti",serif;font-weight:400;font-size:clamp(46px,8vw,86px);line-height:1.15;margin:20px 0 14px;letter-spacing:-.02em;color:#9C2D14;background:linear-gradient(165deg,#FFB03A 0%,#FF7A1A 26%,#F04E12 52%,#C92A0E 76%,#8F1406 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;transform:rotate(-2deg);transform-origin:left center;filter:drop-shadow(0 0 10px rgba(255,244,214,.85)) drop-shadow(0 0 26px rgba(255,196,110,.35))}
+h1 em{font-style:normal;color:transparent;-webkit-text-fill-color:transparent}
+@media (prefers-color-scheme:dark){h1{background-image:linear-gradient(165deg,#FFC65C 0%,#FF8A2A 30%,#FF5A1F 58%,#E83A12 82%,#B91F0B 100%);filter:drop-shadow(0 0 10px rgba(255,244,214,.55)) drop-shadow(0 0 28px rgba(255,170,60,.42))}}
 .lede{font-size:clamp(16.5px,2.3vw,19px);line-height:1.85;color:var(--ink);max-width:720px;margin:0;text-align:justify}
 .lede strong{color:var(--ink-strong)}
 .meta{margin-top:16px;font-size:12.5px;line-height:1.7;color:var(--muted);font-family:var(--font-sans);max-width:720px}
